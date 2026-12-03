@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "skey" do
-  version "0.2.1"
-  sha256 "62a667e9790d11f566e496517ae0315b7db1e0657ed20fc4b4c325579dd6ea1a"
+  version "0.3.0"
+  sha256 "ca49f95f95e308072d108ce65e5a89f432da5cabbe458250147b1306af6c8df5"
 
   url "https://github.com/SLyHuy/SKey/releases/download/v#{version}/SKey-#{version}.dmg"
   name "SKey"
