@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "s-display" do
-  version "0.2.0"
-  sha256 "795d68e4ef8aabd8973b7f8cc4c1627fdaf65f982321ea51aa0cbd00bd0e7d59"
+  version "0.2.1"
+  sha256 "cb9888376b9d4fe52f2c09e10376f1c98461a5ce2d39f423d68c530d319cf665"
 
   url "https://github.com/SLyHuy/S-Display/releases/download/v#{version}/S-Display-#{version}.dmg"
   name "S-Display"
